@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+.local.properties
+.DS_Store
+
+# Logs
+*.log
+
+# APKs
+*.apk
+*.aab
